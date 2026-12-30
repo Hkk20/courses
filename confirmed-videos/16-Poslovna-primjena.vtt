@@ -1,0 +1,104 @@
+WEBVTT
+
+1
+00:00:00.060 --> 00:00:03.237
+Oblikovanje upita može
+pomoći pri organizaciji,
+
+2
+00:00:03.237 --> 00:00:08.250
+optimizaciji i automatizaciji zadataka
+u poslovnom i akademskom radu.
+
+3
+00:00:08.930 --> 00:00:12.740
+Kao prvi primjer odaberi zadatak
+čiji rezultat možeš provjeriti.
+
+4
+00:00:13.470 --> 00:00:16.927
+Model može predlagati ideje,
+sastaviti nacrt e-poruke,
+
+5
+00:00:16.927 --> 00:00:20.670
+prilagoditi ton poruke i
+urediti strukturu dokumenta.
+
+6
+00:00:21.200 --> 00:00:24.402
+Može također sažeti,
+proširiti ili prevesti tekst,
+
+7
+00:00:24.402 --> 00:00:29.810
+pomoći s jednostavnim računom ili pripremiti
+upit za generator slike ili videa.
+
+8
+00:00:30.480 --> 00:00:32.510
+Odredi temu i zadatak.
+
+9
+00:00:32.580 --> 00:00:37.900
+Navedi koju radnju model treba izvršiti,
+kakav stil želiš i što točno treba vratiti.
+
+10
+00:00:38.690 --> 00:00:41.456
+Dodaj kontekst ili kratak
+primjer ako pomažu,
+
+11
+00:00:41.456 --> 00:00:44.880
+ali ne unosi povjerljive
+podatke u neodobren alat.
+
+12
+00:00:45.430 --> 00:00:50.680
+Za programski zadatak navedi jezik,
+verziju, očekivani ulaz i ponašanje.
+
+13
+00:00:50.700 --> 00:00:54.910
+U ovom primjeru funkcija u Pythonu
+treba vratiti samo parne brojeve.
+
+14
+00:00:54.940 --> 00:00:59.690
+Dodaj i rubni slučaj: za prazan
+ulaz rezultat mora ostati prazan.
+
+15
+00:01:00.320 --> 00:01:03.880
+Pokreni generirani kôd u
+sigurnom okruženju za testiranje.
+
+16
+00:01:03.930 --> 00:01:06.990
+Za svaki primjer unaprijed
+odredi ispravan ishod.
+
+17
+00:01:07.100 --> 00:01:11.720
+Za popis jedan, dva, nula i
+pet rezultat je dva i nula.
+
+18
+00:01:11.740 --> 00:01:14.820
+Za prazan popis rezultat je prazan popis.
+
+19
+00:01:15.390 --> 00:01:19.970
+Prije uporabe pregledaj sadržaj uz
+vlastito iskustvo i provjerljive izvore.
+
+20
+00:01:19.970 --> 00:01:23.960
+Pogledaj je li alat doista uštedio
+vrijeme nakon provjere i dorade.
+
+21
+00:01:24.480 --> 00:01:28.810
+Zadrži način rada koji je dao točan,
+koristan i ponovljiv rezultat.
