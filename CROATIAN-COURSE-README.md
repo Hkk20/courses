@@ -1,6 +1,6 @@
 # Croatian CourseForge course
 
-This is the runnable Croatian learner-facing course. It has 17 video lessons. 10 have their finished Croatian video with Croatian subtitles, in `confirmed-videos/`. The other 7 show "Hrvatski video u pripremi" (video in preparation) until their video is ready.
+This is the runnable Croatian learner-facing course. It has 17 video lessons. All 17 have their finished Croatian video with Croatian subtitles, in `confirmed-videos/`.
 
 ## Run it
 
@@ -34,8 +34,15 @@ Open the local URL printed by Vite, normally `http://localhost:3000`.
 | `07-Zadavanje-uloge` | Zadavanje uloge | 16906 |
 | `08-Ulazni-i-izlazni-formati` | Ulazni i izlazni formati | 16899 |
 | `09-Postupno-rjesavanje` | Tehnika postupnog rješavanja | 16927 |
+| `10-Naknadne-upute` | Naknadne upute | 16928 |
+| `11-Provjera-odgovora` | Provjera odgovora | 16911 |
+| `12-Navodenje-uporabe-modela` | Kako navesti sadržaj iz generativnog modela | 16912 |
+| `13-Pristranost` | Pristranost u odgovorima | 16940 |
+| `14-Neprimjereni-odgovori` | Neprimjereni odgovori | 16933 |
+| `15-Osobna-primjena` | Primjena u osobnom životu | 16929 |
+| `16-Poslovna-primjena` | Primjena u poslu | 17021 |
 
-Still in preparation: Naknadne upute (16928), Provjera odgovora (16911), Kako navesti sadržaj iz generativnog modela (16912), Pristranost u odgovorima (16940), Neprimjereni odgovori (16933), Primjena u poslu (17021), Primjena u osobnom životu (16929).
+In the course, `16-Poslovna-primjena` comes before `15-Osobna-primjena`.
 
 To add a video, put its `.mp4` and `.vtt` with the same name into `confirmed-videos/` and add the lesson id and the name to `confirmedVideos` in `index.html`.
 
