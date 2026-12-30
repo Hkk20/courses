@@ -1,0 +1,91 @@
+WEBVTT
+
+1
+00:00:00.140 --> 00:00:05.320
+Tehnika zero-shot znači zadati
+zadatak bez demonstracijskih primjera.
+
+2
+00:00:05.800 --> 00:00:07.662
+Model odgovara na temelju upute,
+
+3
+00:00:07.662 --> 00:00:11.560
+dostupnog konteksta i onoga što
+je naučio tijekom treniranja.
+
+4
+00:00:12.060 --> 00:00:15.880
+Jednostavan zero-shot upit
+može stati u jednu rečenicu.
+
+5
+00:00:15.880 --> 00:00:19.130
+Na primjer: „Opiši pojam
+umjetne inteligencije.”
+
+6
+00:00:19.280 --> 00:00:21.840
+Procijeni je li odgovor jasan i izravan.
+
+7
+00:00:22.220 --> 00:00:26.160
+Upotrijebi glagol koji označava
+radnju, primjerice „razvrstaj”.
+
+8
+00:00:26.260 --> 00:00:31.280
+Zatim opiši zadatak i jasno označi
+podatke koje model treba obraditi.
+
+9
+00:00:31.880 --> 00:00:34.822
+Cijeli upit može glasiti:
+„Razvrstaj sljedeći
+
+10
+00:00:34.822 --> 00:00:38.220
+komentar kao neutralan,
+negativan ili pozitivan.
+
+11
+00:00:38.220 --> 00:00:40.540
+Komentar: Mislim da je odmor u redu.”
+
+12
+00:00:41.270 --> 00:00:43.540
+Pošalji upit pa pregledaj odgovor.
+
+13
+00:00:43.560 --> 00:00:46.640
+U izvornom primjeru komentar
+je razvrstan kao neutralan.
+
+14
+00:00:46.640 --> 00:00:50.100
+Provjeri je li model odabrao
+jednu od ponuđenih oznaka.
+
+15
+00:00:50.760 --> 00:00:53.470
+Ova je tehnika korisna
+za jednostavna pitanja,
+
+16
+00:00:53.470 --> 00:00:57.120
+početak razgovora i isprobavanje
+različitih formulacija.
+
+17
+00:00:57.860 --> 00:01:02.080
+Možeš je kombinirati s drugim
+tehnikama kad želiš detaljniji odgovor.
+
+18
+00:01:02.790 --> 00:01:05.753
+Za vježbu kreni od
+jednostavnog upita i provjeri
+
+19
+00:01:05.753 --> 00:01:08.510
+kako preciznija uputa mijenja rezultat.

@@ -1,0 +1,110 @@
+WEBVTT
+
+1
+00:00:00.090 --> 00:00:04.430
+U tehnici few-shot u upit dodaješ
+nekoliko riješenih primjera.
+
+2
+00:00:04.450 --> 00:00:07.171
+Njima pokazuješ modelu kakav zadatak treba
+
+3
+00:00:07.171 --> 00:00:10.760
+riješiti i kako očekivani
+odgovor treba izgledati.
+
+4
+00:00:11.430 --> 00:00:15.090
+Svaki primjer povezuje
+ulaz i očekivani izlaz.
+
+5
+00:00:15.900 --> 00:00:20.190
+Kod razvrstavanja komentara „Ovo
+je nevjerojatno” uparujemo s
+
+6
+00:00:20.190 --> 00:00:24.690
+oznakom „pozitivno”, a „Ovo je
+loše” s oznakom „negativno”.
+
+7
+00:00:25.200 --> 00:00:28.960
+Tekst komentara je
+ulaz, a oznaka je izlaz.
+
+8
+00:00:29.860 --> 00:00:32.670
+Najprije jasno zadaj radnju.
+
+9
+00:00:32.670 --> 00:00:37.590
+Na primjer: „Riješi računski zadatak
+uzimajući u obzir sljedeće primjere.”
+
+10
+00:00:38.020 --> 00:00:43.470
+Zatim upiši riješene primjere pa
+dodaj novi zadatak bez rješenja.
+
+11
+00:00:44.120 --> 00:00:48.270
+Odaberi primjere koji pokazuju
+kako zadatak treba riješiti.
+
+12
+00:00:49.230 --> 00:00:54.250
+Ako Ivan ima petnaest jabuka i
+podijeli šest, ostane mu devet.
+
+13
+00:00:55.070 --> 00:01:01.250
+Ako u jednoj košnici ima deset pčela, u
+sedam takvih košnica ima sedamdeset pčela.
+
+14
+00:01:02.220 --> 00:01:08.060
+Zatim dodaj problem koji model treba
+riješiti: „Marko je kupio pet bilježnica.
+
+15
+00:01:08.060 --> 00:01:10.570
+Svaka stoji dvadeset novčanih jedinica.
+
+16
+00:01:10.760 --> 00:01:12.830
+Koliko je ukupno potrošio?”
+
+17
+00:01:13.400 --> 00:01:14.230
+Pošalji upit.
+
+18
+00:01:15.280 --> 00:01:19.730
+Kad dobiješ odgovor, provjeri
+račun: pet puta dvadeset je sto.
+
+19
+00:01:20.610 --> 00:01:24.116
+Za složeniji zadatak odaberi
+onoliko primjera koliko
+
+20
+00:01:24.116 --> 00:01:27.500
+treba da pokažeš očekivani
+postupak i format.
+
+21
+00:01:28.400 --> 00:01:32.966
+Za vježbu pošalji isti zadatak
+dvaput: prvi put bez primjera,
+
+22
+00:01:32.966 --> 00:01:36.460
+a drugi put s nekoliko riješenih primjera.
+
+23
+00:01:36.680 --> 00:01:40.680
+Usporedi točnost,
+postupak i oblik odgovora.

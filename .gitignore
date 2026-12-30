@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+
+# Kept on the PC only, not needed by the site
+public/
+TODO.md
+app.config.ts
+tsconfig.json

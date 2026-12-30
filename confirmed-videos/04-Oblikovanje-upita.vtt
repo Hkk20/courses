@@ -1,0 +1,108 @@
+WEBVTT
+
+1
+00:00:00.070 --> 00:00:04.300
+Upit, odnosno prompt, uputa je
+koju daješ generativnom modelu.
+
+2
+00:00:04.300 --> 00:00:07.593
+Oblikovanje upita obuhvaća
+sastavljanje i uređivanje
+
+3
+00:00:07.593 --> 00:00:10.920
+tih uputa kako bi model
+izvršio željenu radnju.
+
+4
+00:00:11.440 --> 00:00:16.180
+Upit može biti kratak ili složen,
+ovisno o očekivanom rezultatu.
+
+5
+00:00:16.860 --> 00:00:20.509
+Korisni dijelovi su konkretna
+uputa, ulazni podaci,
+
+6
+00:00:20.509 --> 00:00:24.580
+kontekst ili primjeri,
+ograničenja i izlazni format.
+
+7
+00:00:25.280 --> 00:00:28.810
+Prvo odredi jasan zadatak
+usmjeren na određenu radnju.
+
+8
+00:00:28.810 --> 00:00:32.030
+Zatim dodaj podatke koje
+model treba obraditi.
+
+9
+00:00:32.360 --> 00:00:37.010
+Primjer: sastavi popis sinonima za
+riječi „inteligencija” i „umjetna”.
+
+10
+00:00:37.660 --> 00:00:40.476
+Dodaj relevantan
+kontekst: traženi sinonimi
+
+11
+00:00:40.476 --> 00:00:43.970
+trebaju biti postojeći i
+lako razumljivi izrazi.
+
+12
+00:00:44.020 --> 00:00:48.560
+Postavi granicu, primjerice najviše
+pet sinonima za svaku riječ.
+
+13
+00:00:48.560 --> 00:00:51.673
+Odredi format odgovora:
+tablica s dva stupca,
+
+14
+00:00:51.673 --> 00:00:54.790
+prvi za zadanu riječ, drugi za sinonime.
+
+15
+00:00:55.380 --> 00:00:58.231
+Za novi razgovor odaberi
+odgovarajući gumb,
+
+16
+00:00:58.231 --> 00:01:01.300
+napiši upit u polje za unos i pošalji ga.
+
+17
+00:01:01.380 --> 00:01:02.480
+Pričekaj odgovor.
+
+18
+00:01:03.100 --> 00:01:06.730
+Novim upitima možeš nastaviti
+temu i doraditi sadržaj.
+
+19
+00:01:06.730 --> 00:01:09.630
+Pomiči prikaz za pregled
+prethodnih poruka.
+
+20
+00:01:10.190 --> 00:01:13.870
+Ako su opcije dostupne, preimenuj
+razgovor ili ga izbriši.
+
+21
+00:01:14.280 --> 00:01:17.312
+Kad razumiješ dijelove
+upita, možeš ih prilagoditi
+
+22
+00:01:17.312 --> 00:01:20.270
+zadatku i jasnije zadati
+očekivani sadržaj.

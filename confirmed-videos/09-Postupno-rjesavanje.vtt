@@ -1,0 +1,101 @@
+WEBVTT
+
+1
+00:00:00.120 --> 00:00:03.455
+Postupno rješavanje, u
+izvorniku Chain of Thought,
+
+2
+00:00:03.455 --> 00:00:07.140
+znači razložiti složeniji
+zadatak na manje korake.
+
+3
+00:00:07.950 --> 00:00:10.535
+Modelu možeš pokazati riješeni primjer ili
+
+4
+00:00:10.535 --> 00:00:13.900
+zatražiti kratak prikaz
+postupka i međurezultata.
+
+5
+00:00:14.530 --> 00:00:17.230
+U ovom zadatku ne zbrajamo sve brojeve.
+
+6
+00:00:17.250 --> 00:00:20.201
+Iz zadanog skupa izdvajamo
+samo neparne brojeve,
+
+7
+00:00:20.201 --> 00:00:23.380
+a zatim provjeravamo je
+li njihov zbroj paran.
+
+8
+00:00:24.030 --> 00:00:26.060
+Pripremi sličan riješeni primjer.
+
+9
+00:00:26.190 --> 00:00:31.090
+Iz skupa četiri, pet, šest
+i sedam izdvoji pet i sedam.
+
+10
+00:00:31.230 --> 00:00:34.610
+Njihov je zbroj dvanaest,
+a dvanaest je paran broj.
+
+11
+00:00:35.250 --> 00:00:38.640
+Time pokazuješ postupak koji
+očekuješ i u novom zadatku.
+
+12
+00:00:38.960 --> 00:00:43.390
+Spoji uputu, riješeni primjer
+i nove podatke u jedan upit.
+
+13
+00:00:43.430 --> 00:00:46.780
+Jasno odvoji primjer od skupa
+koji model treba obraditi.
+
+14
+00:00:47.510 --> 00:00:49.760
+Pošalji upit i pregledaj odgovor.
+
+15
+00:00:50.430 --> 00:00:54.770
+Možeš izostaviti riješeni primjer
+i zadati što model treba prikazati.
+
+16
+00:00:55.030 --> 00:00:59.630
+Zatraži da izdvoji neparne brojeve,
+prikaže zbroj i napiše zaključak.
+
+17
+00:00:59.830 --> 00:01:03.180
+Tako možeš provjeriti postupak
+i bez primjera u upitu.
+
+18
+00:01:03.800 --> 00:01:07.350
+U svom računu iz skupa
+izdvajamo tri i devet.
+
+19
+00:01:07.350 --> 00:01:11.150
+Njihov je zbroj dvanaest, pa
+je odgovor da, zbroj je paran.
+
+20
+00:01:11.790 --> 00:01:14.510
+Usporedi svaki korak s odgovorom modela.
+
+21
+00:01:15.050 --> 00:01:18.670
+Uredan prikaz postupka nije
+jamstvo da je rezultat točan.

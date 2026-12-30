@@ -1,0 +1,124 @@
+WEBVTT
+
+1
+00:00:00.070 --> 00:00:03.370
+Ulazni format je način na koji
+raspoređuješ dijelove upita.
+
+2
+00:00:03.720 --> 00:00:07.540
+Izlazni format je oblik u kojem
+želiš da model prikaže odgovor.
+
+3
+00:00:08.170 --> 00:00:11.980
+U ulaznom formatu određuješ
+redoslijed upute i podataka.
+
+4
+00:00:12.280 --> 00:00:15.070
+Izlazni format je ono
+što model treba vratiti.
+
+5
+00:00:15.560 --> 00:00:19.773
+Primjerice, kao ulaz zadaj
+nazive tema i kratke opise,
+
+6
+00:00:19.773 --> 00:00:24.180
+a kao izlaz zatraži tablicu
+sa stupcima Tema i Opis.
+
+7
+00:00:24.580 --> 00:00:27.791
+Na kraju upita napiši
+„Prikaži u obliku” ili
+
+8
+00:00:27.791 --> 00:00:31.760
+„Vrati u sljedećem formatu”
+i navedi što očekuješ.
+
+9
+00:00:31.760 --> 00:00:36.410
+Uglate zagrade pomažu označiti
+odabrani oblik, ali nisu obvezne.
+
+10
+00:00:36.450 --> 00:00:40.050
+Dodaj jasne nazive stupaca
+ili primjer ako je potreban.
+
+11
+00:00:40.890 --> 00:00:43.932
+Ako zatražiš tablicu sa
+stupcima Tema i Opis,
+
+12
+00:00:43.932 --> 00:00:47.680
+model treba razdvojiti
+nazive i opise u dva stupca.
+
+13
+00:00:47.680 --> 00:00:52.680
+U ovom primjeru prvi je redak o čišćenju
+podataka, a drugi o vizualizaciji.
+
+14
+00:00:52.690 --> 00:00:56.990
+Provjeri da su nazivi polja i njihov
+redoslijed onakvi kakve si zadao.
+
+15
+00:00:57.760 --> 00:00:59.690
+Tablica olakšava usporedbu.
+
+16
+00:00:59.960 --> 00:01:02.772
+CSV, odnosno vrijednosti
+odvojene zarezima,
+
+17
+00:01:02.772 --> 00:01:07.110
+koristan je za prijenos u tablični
+program ili bazu podataka.
+
+18
+00:01:07.540 --> 00:01:11.784
+Za mrežne projekte možeš zatražiti
+označni jezik poput HTML-a.
+
+19
+00:01:11.784 --> 00:01:14.940
+Za programski primjer navedi točan jezik.
+
+20
+00:01:15.560 --> 00:01:18.788
+Ako radiš s običnim
+tekstom, možeš zadati popis,
+
+21
+00:01:18.788 --> 00:01:22.500
+sadržaj, naslove, podnaslove
+ili duljinu odlomaka.
+
+22
+00:01:22.970 --> 00:01:27.270
+Kombiniraj uputu o rasporedu s
+primjerom kako odgovor treba izgledati.
+
+23
+00:01:27.370 --> 00:01:30.320
+Prije nego što ga upotrijebiš,
+provjeri redoslijed,
+
+24
+00:01:30.320 --> 00:01:33.620
+nazive polja i odgovara li
+format sljedećem koraku.
+
+25
+00:01:34.090 --> 00:01:39.040
+Ako se rezultat uvozi u tablični program,
+isprobaj uvoz na nekoliko redaka.
